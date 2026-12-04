@@ -24,3 +24,5 @@ The example photographs are from Pexels and Unsplash. Replace their references a
 
 - [Sample portrait on Pexels](https://www.pexels.com/photo/415829/)
 - [Forest by Philipp Schlabs](https://unsplash.com/photos/white-fog-on-forest-jew8Kj3nFSs)
+- [Mountain lake on Pexels](https://www.pexels.com/photo/2662116/)
+- [Misty ridge on Pexels](https://www.pexels.com/photo/167684/)

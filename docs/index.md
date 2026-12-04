@@ -20,3 +20,18 @@ I’m a photographer and writer drawn to quiet places, changing light, and the s
 
 </figure>
 </section>
+
+<section class="home-gallery" aria-labelledby="gallery-heading" markdown="1">
+
+<h2 id="gallery-heading">In the field</h2>
+
+<div class="gallery-grid" markdown="1">
+
+![A turquoise lake reflecting snow-covered mountains](assets/alpine.jpg){ loading=lazy decoding=async }
+
+![Fog drifting over a rocky, tree-covered ridge](assets/ridge.jpg){ loading=lazy decoding=async }
+
+![Mist drifting over an evergreen forest](assets/forest.jpg){ loading=lazy decoding=async }
+
+</div>
+</section>

@@ -83,3 +83,30 @@ form button { justify-self: start; }
 @media (max-width: 23rem) {
   .footer { flex-wrap: wrap; padding-block: .75rem; }
 }
+
+.home-gallery {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.home-gallery h2 {
+  margin: 0 0 1.25rem;
+  font: 400 clamp(2rem, 4vw, 3rem)/1.1 Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.gallery-grid p { margin: 0; }
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: .4rem;
+  background: #dce5db;
+}
