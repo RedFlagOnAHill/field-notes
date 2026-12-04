@@ -1,0 +1,18 @@
+site_name: Nora Ellis
+site_description: A sample personal site for a photographer and writer.
+theme:
+  name: mkdocs
+  custom_dir: overrides
+nav:
+  - Home: index.md
+  - About: about.md
+  - Contact: contact.md
+markdown_extensions:
+  - attr_list
+  - md_in_html
+extra_css:
+  - assets/site.css
+extra_javascript:
+  - assets/contact.js
+extra:
+  contact_endpoint: ""
