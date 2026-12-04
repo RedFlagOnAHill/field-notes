@@ -77,3 +77,9 @@ form button { justify-self: start; }
 @media (max-width: 23rem) {
   .header { flex-wrap: wrap; padding-block: .75rem; }
 }
+
+.footer a { color: inherit; }
+
+@media (max-width: 23rem) {
+  .footer { flex-wrap: wrap; padding-block: .75rem; }
+}

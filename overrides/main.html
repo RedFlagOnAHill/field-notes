@@ -1,5 +1,6 @@
+{% set legal_pages = ["impressum.md", "datenschutz.md"] %}
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.meta.lang | default('en') | e }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +14,7 @@
   <header class="frame header">
     <a class="wordmark" href="{{ nav.homepage.url | url }}">{{ config.site_name }}</a>
     <nav aria-label="Main navigation">
-      {% for item in nav %}
+      {% for item in nav if item.file.src_uri not in legal_pages %}
         <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
@@ -23,7 +24,11 @@
   </main>
   <footer class="frame footer">
     <span>{{ config.site_name }}</span>
-    <span>Sample personal site</span>
+    <nav aria-label="Rechtliche Informationen" lang="de">
+      {% for item in nav if item.file.src_uri in legal_pages %}
+        <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
   </footer>
 </body>
 </html>

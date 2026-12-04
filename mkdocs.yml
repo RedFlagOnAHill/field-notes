@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - About: about.md
   - Contact: contact.md
+  - Impressum: impressum.md
+  - Datenschutz: datenschutz.md
 markdown_extensions:
   - attr_list
   - md_in_html
